@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+Projet : MyDose
+Fichier : bg_circle.xml
+Description : Pastille ronde de l'initiale
+Responsable(s) :
+- AQIL Majda
+- ELGHOMRI Fatima Zahra
+- ELHICHEM Sara
+-->
+<shape xmlns:android="http://schemas.android.com/apk/res/android"
+    android:shape="oval">
+    <solid android:color="@color/primary"/>
+</shape>

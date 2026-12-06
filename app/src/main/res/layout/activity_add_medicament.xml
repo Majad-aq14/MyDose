@@ -1,0 +1,101 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+Projet : MyDose
+Fichier : activity_add_medicament.xml
+Description : Formulaire d'ajout / modification d'un médicament
+Responsable(s) :
+- AQIL Majda
+- ELGHOMRI Fatima Zahra
+- ELHICHEM Sara
+-->
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="16dp">
+
+        <EditText
+            android:id="@+id/etNom"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="@string/hint_nom"
+            android:inputType="text"
+            android:minHeight="48dp" />
+
+        <EditText
+            android:id="@+id/etDosage"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="@string/hint_dosage"
+            android:inputType="text"
+            android:minHeight="48dp" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="12dp"
+            android:text="@string/label_forme" />
+
+        <Spinner
+            android:id="@+id/spForme"
+            android:layout_width="match_parent"
+            android:layout_height="48dp" />
+
+        <Button
+            android:id="@+id/btnHeure"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="12dp"
+            android:text="@string/btn_heure" />
+
+        <TextView
+            android:id="@+id/tvHeure"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/heure_defaut"
+            android:textSize="16sp" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="12dp"
+            android:text="@string/label_jours" />
+
+        <TableLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content">
+
+            <TableRow>
+                <CheckBox android:id="@+id/cbL" android:text="L" android:checked="true" />
+                <CheckBox android:id="@+id/cbMa" android:text="M" android:checked="true" />
+                <CheckBox android:id="@+id/cbMe" android:text="M" android:checked="true" />
+                <CheckBox android:id="@+id/cbJ" android:text="J" android:checked="true" />
+            </TableRow>
+            <TableRow>
+                <CheckBox android:id="@+id/cbV" android:text="V" android:checked="true" />
+                <CheckBox android:id="@+id/cbS" android:text="S" android:checked="true" />
+                <CheckBox android:id="@+id/cbD" android:text="D" android:checked="true" />
+            </TableRow>
+        </TableLayout>
+
+        <Switch
+            android:id="@+id/swRappel"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:minHeight="48dp"
+            android:text="@string/switch_rappel" />
+
+        <Button
+            android:id="@+id/btnSave"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="16dp"
+            android:background="@drawable/bg_button_round"
+            android:text="@string/btn_save"
+            android:textColor="@color/white" />
+    </LinearLayout>
+</ScrollView>
