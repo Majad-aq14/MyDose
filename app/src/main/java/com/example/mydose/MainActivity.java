@@ -3,9 +3,8 @@
  * Fichier : MainActivity.java
  * Description : Écran d'accueil - prises du jour
  * Responsable(s) :
- * - AQIL Majda
  * - ELGHOMRI Fatima Zahra
- * - ELHICHEM Sara
+
  */
 package com.example.mydose;
 

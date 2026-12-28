@@ -4,8 +4,7 @@
  * Description : Liste, recherche et gestion des médicaments
  * Responsable(s) :
  * - AQIL Majda
- * - ELGHOMRI Fatima Zahra
- * - ELHICHEM Sara
+
  */
 package com.example.mydose;
 

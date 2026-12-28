@@ -3,9 +3,8 @@
  * Fichier : RegisterActivity.java
  * Description : Inscription d'un patient avec validation des saisies
  * Responsable(s) :
- * - AQIL Majda
  * - ELGHOMRI Fatima Zahra
- * - ELHICHEM Sara
+
  */
 package com.example.mydose;
 

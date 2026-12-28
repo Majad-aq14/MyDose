@@ -3,9 +3,8 @@
  * Fichier : DataStore.java
  * Description : Données fictives : comptes patients et médicaments
  * Responsable(s) :
- * - AQIL Majda
  * - ELGHOMRI Fatima Zahra
- * - ELHICHEM Sara
+
  */
 package com.example.mydose;
 

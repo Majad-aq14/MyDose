@@ -3,9 +3,8 @@
  * Fichier : User.java
  * Description : Modèle d'un patient (compte et ses médicaments)
  * Responsable(s) :
- * - AQIL Majda
  * - ELGHOMRI Fatima Zahra
- * - ELHICHEM Sara
+
  */
 package com.example.mydose;
 

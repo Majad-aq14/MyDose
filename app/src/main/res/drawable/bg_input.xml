@@ -1,13 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
-<!--
-Projet : MyDose
-Fichier : bg_input.xml
-Description : Fond des champs de saisie
-Responsable(s) :
-- AQIL Majda
-- ELGHOMRI Fatima Zahra
-- ELHICHEM Sara
--->
+
 <shape xmlns:android="http://schemas.android.com/apk/res/android"
     android:shape="rectangle">
     <solid android:color="@color/white"/>

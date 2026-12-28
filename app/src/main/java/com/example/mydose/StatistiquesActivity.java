@@ -4,8 +4,7 @@
  * Description : Affichage des statistiques d'observance
  * Responsable(s) :
  * - AQIL Majda
- * - ELGHOMRI Fatima Zahra
- * - ELHICHEM Sara
+
  */
 package com.example.mydose;
 

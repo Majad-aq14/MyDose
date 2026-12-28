@@ -1,11 +1,10 @@
 /*
  * Projet : MyDose
- * Fichier : HistoriqueActivity.java
+ * Fichier :  HistoriqueActivity.java
  * Description : Historique des prises avec filtre par date
  * Responsable(s) :
  * - AQIL Majda
- * - ELGHOMRI Fatima Zahra
- * - ELHICHEM Sara
+
  */
 package com.example.mydose;
 

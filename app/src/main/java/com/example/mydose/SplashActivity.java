@@ -3,9 +3,8 @@
  * Fichier : SplashActivity.java
  * Description : Écran de démarrage (2 secondes)
  * Responsable(s) :
- * - AQIL Majda
  * - ELGHOMRI Fatima Zahra
- * - ELHICHEM Sara
+
  */
 package com.example.mydose;
 

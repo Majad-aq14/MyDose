@@ -1,13 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
-<!--
-Projet : MyDose
-Fichier : activity_medicaments.xml
-Description : Liste des médicaments
-Responsable(s) :
-- AQIL Majda
-- ELGHOMRI Fatima Zahra
-- ELHICHEM Sara
--->
+
 <androidx.constraintlayout.widget.ConstraintLayout
     xmlns:android="http://schemas.android.com/apk/res/android"
     xmlns:app="http://schemas.android.com/apk/res-auto"

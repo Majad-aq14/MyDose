@@ -3,9 +3,8 @@
  * Fichier : AddMedicamentActivity.java
  * Description : Ajout et modification d'un médicament
  * Responsable(s) :
- * - AQIL Majda
  * - ELGHOMRI Fatima Zahra
- * - ELHICHEM Sara
+
  */
 package com.example.mydose;
 
